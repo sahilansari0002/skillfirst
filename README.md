@@ -1,48 +1,25 @@
-<a href="https://github.com/sahilansari0002/skillfirst"><img src="docs/readme-hero.svg" width="100%" alt="SkillFirst — A freelancing platform connecting clients and freelancers, built with Next.js."></a>
+<a name="overview"></a>
+<img src="docs/readme-hero.svg" width="100%" alt="SkillFirst · Client experience · Next.js · React · TypeScript">
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; ✦ &nbsp;
-  <a href="#inside">Inside the project</a> &nbsp; ✦ &nbsp;
-  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
-  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
-</p>
+<p align="center"><a href="https://sahil-ali-java-portfolio.compassionatehorn32.chatgpt.site"><strong>Portfolio ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://www.linkedin.com/in/sahilansari0002/"><strong>LinkedIn ↗</strong></a></p>
 
-<a name="about"></a>
+**SkillFirst** · A marketplace prototype with separate client and freelancer journeys. The client dashboard contains the job posting flow and links to messaging.
 
-## 01. About
+| Explore | What to look for |
+| :--- | :--- |
+| [`page.tsx`](app/client/dashboard/page.tsx) | Follow the job form and posting handler. |
+| [`page.tsx`](app/client/messages/page.tsx) | Read the messaging view. |
+| [`page.tsx`](app/freelancer/dashboard/page.tsx) | Compare the freelancer workspace. |
 
-**SkillFirst** — A freelancing platform connecting clients and freelancers, built with Next.js.
-
-Built and maintained by [Sahil Ali](https://github.com/sahilansari0002), Full Stack Java Developer (Java · Spring Boot · React.js · PostgreSQL), open to work in India, the UAE and remote.
-
-<a name="inside"></a>
-
-## 02. Inside the project
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Next.js"> <img src="https://img.shields.io/badge/React-0b100e?style=for-the-badge&logoColor=c6f24e" alt="React"> <img src="https://img.shields.io/badge/TypeScript-0b100e?style=for-the-badge&logoColor=c6f24e" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Tailwind CSS">
-</p>
-
-- **Repository:** [skillfirst](https://github.com/sahilansari0002/skillfirst)
-- **Tech stack:** Next.js, React, TypeScript, Tailwind CSS
-- **Live site:** not published from this repository
-
-<a name="setup"></a>
-
-## 03. Run locally
+## Run locally
 
 ```sh
 git clone https://github.com/sahilansari0002/skillfirst.git
 cd skillfirst
-npm install
+npm ci
 npm run dev
 ```
 
+Open the local URL printed by the development server. Use `npm run build` for a production build.
 
-<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
-
-<p align="center">
-  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
-  <a href="https://sahilportfolios.netlify.app/">Portfolio</a> &nbsp; ✦ &nbsp;
-  <a href="#about">Back to top ↑</a>
-</p>
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Connect with Sahil Ali on LinkedIn"></a>
